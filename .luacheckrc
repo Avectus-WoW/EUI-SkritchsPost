@@ -1,4 +1,4 @@
--- luacheck config for SkritchsPost (WoW Forever, Interface 16001)
+-- luacheck config for EUI-SkritchsPost (WoW Forever, Interface 16001)
 -- Run from this folder:  luacheck .
 std = "lua51"
 max_line_length = false
