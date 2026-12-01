@@ -1,0 +1,6 @@
+package-as: EUI-SkritchsPost
+
+ignore:
+  - .github
+  - .luacheckrc
+  - .gitignore
