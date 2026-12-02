@@ -26,6 +26,10 @@ The reminders don't poll: they only watch your bags while you're in a city.
 
 Nothing in Druid Things runs on other classes.
 
+### Inventory Enhancements (all classes)
+
+- **Blizzard sort in OneBag**: a checkbox that makes the Sort button in EllesmereUI Bags' OneBag view run Blizzard's own bag sort instead of EllesmereUI's. MultiBag already uses Blizzard's sort. It's off by default, and Sort to Bottom still works with it on. The other views are unchanged, because their Sort only reorders the display.
+
 ## Install
 
 1. Install EllesmereUI first.
@@ -49,7 +53,7 @@ Nothing in Druid Things runs on other classes.
 ## Good to know
 
 - WoW Forever hides your exact mana from addons while you're in an animal form. Shift Count and the unsafe-shift mana check work around this with the client's own display helpers, so they never read the number directly. If a client update blocks those helpers, the feature switches itself off rather than showing a wrong warning.
-- The Bear Form threat and unsafe-shift features rely on parts of EllesmereUI that aren't a public API. Every access is guarded, so an EllesmereUI update can switch a feature off, but it can't cause errors.
+- The Bear Form threat, unsafe-shift and Blizzard sort features rely on parts of EllesmereUI that aren't a public API. Every access is guarded, so an EllesmereUI update can switch a feature off, but it can't cause errors.
 
 ## Issues
 

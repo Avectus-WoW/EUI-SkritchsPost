@@ -20,7 +20,7 @@ read_globals = {
 
     -- Frames and UI
     "CreateFrame", "UIParent", "GameTooltip", "GameTooltip_Hide", "STANDARD_TEXT_FONT",
-    "IsShiftKeyDown", "ChatEdit_InsertLink", "hooksecurefunc", "InCombatLockdown",
+    "IsShiftKeyDown", "ChatEdit_InsertLink", "hooksecurefunc", "InCombatLockdown", "PlaySound", "SOUNDKIT", "EUI_Bags",
 
     -- Player
     "UnitClass", "UnitLevel", "UnitPowerMax", "UnitPower", "IsPlayerSpell", "IsInInstance",

@@ -2,7 +2,7 @@
 ## Title: Skritch's Post
 ## Author: Avectus
 ## Notes: EllesmereUI plugin. Shopping reminders in major cities (ammo, water, class reagents, rogue poisons, your own items). For druids: Bear Form tank threat on nameplates, an unsafe shift warning on Innervate and Rebirth, and casts left before OOM on form buttons.
-## Version: 1.0.0
+## Version: 1.1.0
 ## IconTexture: Interface\Icons\INV_Letter_15
 ## Category: Inventory
 ## Dependencies: EllesmereUI
@@ -18,4 +18,5 @@ Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
 Core.lua
 Shopping.lua
 Druid.lua
+Inventory.lua
 Register.lua
